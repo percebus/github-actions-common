@@ -35,6 +35,6 @@
   },
   "homepage": "https://github.com/percebus/github-actions-common#readme",
   "devDependencies": {
-    "prettier": "^3.4.2"
+    "prettier": "^3.10.2"
   }
 }
