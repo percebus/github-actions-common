@@ -1,11 +1,14 @@
 # github-actions-common
 
-[![[C]ontinuous [I]ntegration](https://github.com/percebus/github-actions-common/actions/workflows/always.yml/badge.svg)](https://github.com/percebus/github-actions-common/actions/workflows/always.yml)
-[![Pull Request](https://github.com/percebus/github-actions-common/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-common/actions/workflows/pull_request.yml)
-
 [`LICENSE`](./LICENSE.md) | [`TODO`s](./TODO.md)
 
 GitHub re-usable Workflows and Actions
+
+- Pull Request
+  - [![Pull Request](https://github.com/percebus/github-actions-common/actions/workflows/pull_request.yml/badge.svg?event=pull_request)](https://github.com/percebus/github-actions-common/actions/workflows/pull_request.yml)
+- any
+  - [![prettier](https://github.com/percebus/github-actions-common/actions/workflows/prettier-check.yml/badge.svg)](https://github.com/percebus/github-actions-common/actions/workflows/prettier-check.yml)
+  - [![GitHub actions & workflows](https://github.com/percebus/github-actions-common/actions/workflows/github.yml/badge.svg)](https://github.com/percebus/github-actions-common/actions/workflows/github.yml)
 
 ## GitHub
 

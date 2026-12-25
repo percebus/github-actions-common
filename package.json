@@ -6,7 +6,7 @@
     "npm:install:global": "npm install --location=global bower",
     "setup": "npm run npm:install:global",
     "setup:ci": "npm run setup",
-    "_prettier": "prettier .",
+    "_prettier": "npx prettier@latest .",
     "prettier:check": "npm run _prettier -- --check",
     "prettier:write": "npm run _prettier -- --write",
     "lint": "npm run prettier:check",
@@ -33,8 +33,5 @@
   "bugs": {
     "url": "https://github.com/percebus/github-actions-common/issues"
   },
-  "homepage": "https://github.com/percebus/github-actions-common#readme",
-  "devDependencies": {
-    "prettier": "^3.10.3"
-  }
+  "homepage": "https://github.com/percebus/github-actions-common#readme"
 }
